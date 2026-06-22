@@ -1,3 +1,2 @@
-	estonine.com
-  chatcdn.net
-  
+estonine.com
+chatcdn.net
